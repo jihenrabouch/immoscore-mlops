@@ -224,6 +224,6 @@ __marimo__/
 
 
 
-data/
+data/**/*.csv
 models/
 reports/
